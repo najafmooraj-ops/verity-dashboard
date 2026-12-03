@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-02T12:19:10+00:00",
+  "updated_at": "2026-12-03T12:30:40+00:00",
   "screening_criteria": {
     "aircraft_required": "UAV, UAS, unmanned aerial vehicle/system, drone, or aerial robot",
     "indoor_required": "Indoor, warehouse, factory, enclosed facility, racking, or indoor navigation evidence",
@@ -2288,6 +2288,122 @@
       ],
       "screening_status": "Needs human review",
       "indoor_relevance": "Directly relevant"
+    },
+    {
+      "title": "Visibility-Referenced AprilTag Detection Delay Across Geometry and Lighting Conditions for Indoor Micro-UAV Imaging",
+      "date": "2026-12-01",
+      "year": 2026,
+      "keywords": [
+        "AprilTag",
+        "micro UAV",
+        "lighting conditions",
+        "smartphone video"
+      ],
+      "summary": "Successful marker identification does not establish how soon identification occurs after the marker becomes visible. This study characterized AprilTag detection success and visibility-referenced time-to-first-detection (TTFD) under geometric and lighting conditions relevant to indoor micro-unmanned aerial vehicle imaging. Smartphone videos were processed offline using AprilTag 3. Reveal boundaries were annotated independently of detector output, and TTFD was calculated from video presentation timestamps to account for variable frame timing. Phase I comprised 270 trials across three distances, three in-plane marker rotations, and three lighting categories. Phase II comprised 300 trials evaluating IDs 1–10 individually under the lighting categories at fixed geometry. Gaussian-preprocessed Phase I detection success was 99.26% (268/270), with both nondetections occurring at 1.5 m, 0° rotation, and dim lighting. Successful-trial TTFD was 0.0962 ± 0.2313 s (mean ± SD), and 30.60% of successful detections occurred in the first fully unobstructed frame. Phase II achieved 100% detection success, with mean TTFD of 0.0137 ± 0.0348 s and 80.00% first-frame detections. Unfiltered Phase I processing achieved 270/270 detections; the mean Gaussian-minus-unfiltered TTFD difference among 268 successful pairs was +0.00183 s. Delays did not increase uniformly with distance or rotation. Statistical associations remained exploratory because each condition used one recording with repeated cycles and model assumptions were violated. The study provides a traceable approach for reporting detection success alongside visibility-referenced timing, distinguishing eventual identification from first-frame acceptance. These measurements characterize recorded image sequences and do not establish computational latency or performance during micro-UAV flight.",
+      "url": "https://doi.org/10.28991/hij-2026-07-04-08",
+      "doi": "https://doi.org/10.28991/hij-2026-07-04-08",
+      "source": "HighTech and Innovation Journal",
+      "indoor_evidence": [
+        "Indoor",
+        "indoor"
+      ],
+      "screening_status": "Needs human review",
+      "indoor_relevance": "Related indoor application"
+    },
+    {
+      "title": "Impact of AprilTag Detection Latency on Energy Consumption and Carbon Emissions in Indoor Micro-UAV Inventory Systems",
+      "date": "2026-11-01",
+      "year": 2026,
+      "keywords": [
+        "micro UAV",
+        "CO2 emissions",
+        "GNSS-denied environments",
+        "lighting conditions",
+        "energy efficiency"
+      ],
+      "summary": "Indoor warehouse inventory systems increasingly employ micro-unmanned aerial vehicles (micro-UAVs) operating in GNSS-denied environments using vision-based fiducial markers. While previous studies have primarily focused on detection accuracy and localization performance, the influence of perception latency on operational energy demand and environmental impact remains largely unexplored. This study experimentally investigates how AprilTag detection latency under varying viewing distances, yaw orientations, and illumination conditions propagates into hover energy consumption and associated carbon emissions during indoor inventory operations. A full-factorial experimental design comprising 270 trials was conducted by varying viewing distance (0.5-1.5 m), yaw orientation (0°-30°), and illumination level. Detection performance was evaluated using TTFD and detection success rate, with statistical significance assessed through multi-factor ANOVA. Detection latency was translated into hover energy consumption using a validated steady-hover power model and subsequently converted into equivalent CO2 emissions using a grid emission factor. The results indicate that yaw orientation significantly affects detection latency (p = 0.0059), with a 15° misalignment increasing TTFD by approximately 0.35 s, corresponding to an additional energy demand of about 4 J per detection event. Under degraded viewing conditions, detection reliability decreased to approximately 60 %, increasing the expected energy demand per successful detection by more than three times. These latency-induced energy penalties also resulted in proportional increases in estimated carbon emissions during repeated inspection operations. The findings demonstrate that perception latency is not only a sensing performance metric but also an operational factor influencing energy efficiency and environmental sustainability. The proposed perception-energy-emissions framework provides a basis for incorporating vision-system performance into the sustainable design and operation of indoor UAV inventory systems.",
+      "url": "https://openalex.org/W7242069872",
+      "doi": null,
+      "source": "Chemical engineering transactions",
+      "indoor_evidence": [
+        "Indoor",
+        "Indoor",
+        "warehouse",
+        "indoor",
+        "indoor"
+      ],
+      "screening_status": "Needs human review",
+      "indoor_relevance": "Directly relevant"
+    },
+    {
+      "title": "When Vision Falters: Vision-Language-Action Control for Indoor UAVs",
+      "date": "2026-12-02",
+      "year": 2026,
+      "keywords": [],
+      "summary": "In indoor applications such as inspection and search, unmanned aerial vehicles (UAVs) need to execute precise flight maneuvers following language instructions. However, visual degradation can weaken spatial and motion cues in observations, affecting the instruction-following accuracy and trajectory quality of vision-language-action (VLA) models. To mitigate this issue, we draw on cross-frame relationships in visual sequences and introduce the prediction of future correspondence distributions as an auxiliary task for action learning. Our method represents similarities between local features across frames as correspondence distributions, preserving relative similarity information among multiple candidate matches within each neighborhood. The auxiliary prediction objective is jointly optimized with the action prediction objective. We evaluate the method on IndoorUAV-VLA under different types and severity levels of visual degradation. The experimental results show the method's potential for improving indoor UAV control under degraded visual conditions.",
+      "url": "https://openalex.org/W7242345834",
+      "doi": null,
+      "source": "arXiv",
+      "indoor_evidence": [
+        "Indoor",
+        "indoor",
+        "indoor"
+      ],
+      "screening_status": "Needs human review",
+      "indoor_relevance": "Related indoor application"
+    },
+    {
+      "title": "AI-Powered Autonomous Drone for Search and Rescue Operations",
+      "date": "2026-11-30",
+      "year": 2026,
+      "keywords": [
+        "autonomous drones",
+        "search and rescue",
+        "disaster response",
+        "YOLOv10",
+        "human detection",
+        "infrared thermography",
+        "threat detection",
+        "fire and smoke detection",
+        "GPS-denied navigation",
+        "inertial navigation",
+        "optical flow",
+        "single-board computer",
+        "situational awareness",
+        "aerial imagery"
+      ],
+      "summary": "Natural and human-induced disasters such as earthquakes, floods, landslides, forest fires, and building collapses can leave people trapped in locations that are difficult or unsafe for ground teams to reach. Conventional search operations may be slowed by damaged roads, unstable structures, smoke, dust, darkness, poor visibility, and interruptions in communication or satellite navigation. This paper presents the design of an AI-powered autonomous aerial search-and-rescue platform intended to support rescue teams by surveying affected areas and identifying possible victims and hazards. The proposed architecture combines an RGB camera for visible-spectrum imagery, an MLX90640 infrared thermal array for heat-pattern sensing, an Orange Pi 5 single-board computer for onboard processing, and a Pixhawk-based flight-control system. A YOLOv10 object-detection model is considered for identifying people and selected hazards such as fire and smoke from image data. Navigation is planned using GPS when available and inertial and optical-flow sensing as supporting sources when satellite positioning is degraded. The detection events, image evidence, and estimated locations are intended to be transmitted to a ground station for review by the rescue team. The proposed system aims to improve situational awareness, support faster identification of possible victims, and reduce the need for an initial manual inspection of every hazardous location. The paper describes the problem, system architecture, sensor roles, processing pipeline, operational sequence, evaluation plan, limitations, and future extensions. Since measured flight trials and quantitative detection results are not supplied, no numerical improvement in detection accuracy or rescue time is claimed.",
+      "url": "https://doi.org/10.64388/ire1725966",
+      "doi": "https://doi.org/10.64388/ire1725966",
+      "source": "Iconic Research and Engineering Journals",
+      "indoor_evidence": [
+        "GPS-denied"
+      ],
+      "screening_status": "Needs human review",
+      "indoor_relevance": "Related indoor application"
+    },
+    {
+      "title": "When Questions Become Markets",
+      "date": "2026-10-19",
+      "year": 2026,
+      "keywords": [
+        "data markets",
+        "information economics",
+        "patents",
+        "embedded services",
+        "agricultural extension",
+        "Ceram",
+        "IKEA"
+      ],
+      "summary": "Questions become economically useful through work that makes them answerable, keeps observation capability available and turns findings into usable knowledge. Existing empirical studies show why this work belongs in the service and why its resource use needs to be counted. Howells reports fewer experimental trials, reduced factory wastage and a more informed purchaser in CERAM's work for IKEA. McCarthy and colleagues show farmers interpreting returned drone imagery with extension support. Aggeri and colleagues' platform cases place instruments inside continuing organizational arrangements. These findings inform present choices about what to purchase, maintain and return to participants. This report brings them together with information economics, data-market research, patents and financing precedents to examine an evidence economy and its possible extension through AI. Cheaper discovery could locate evidence that avoids collection, reveal a method that makes another action possible to assess, connect compatible buyers or retain useful work for later inquiries. Qualification, rights, access and continuing support determine the full cost of putting the additional connection to use. The proposed integrated AI service has no deployed-system evaluation or established commercial viability; its added benefit over capable procurement remains unmeasured. Specialists, embedded services, networks, cooperatives and public purchasers can organize different parts of this work. Their choices determine which questions receive resources, which capabilities endure and who controls the next inquiry.",
+      "url": "https://doi.org/10.5281/zenodo.23464041",
+      "doi": "https://doi.org/10.5281/zenodo.23464041",
+      "source": "Zenodo (CERN European Organization for Nuclear Research)",
+      "indoor_evidence": [
+        "factory"
+      ],
+      "screening_status": "Needs human review",
+      "indoor_relevance": "Related indoor application"
     }
   ]
 }

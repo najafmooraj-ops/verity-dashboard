@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-03T12:30:40+00:00",
+  "updated_at": "2026-12-04T11:09:59+00:00",
   "screening_criteria": {
     "aircraft_required": "UAV, UAS, unmanned aerial vehicle/system, drone, or aerial robot",
     "indoor_required": "Indoor, warehouse, factory, enclosed facility, racking, or indoor navigation evidence",
@@ -2401,6 +2401,54 @@
       "source": "Zenodo (CERN European Organization for Nuclear Research)",
       "indoor_evidence": [
         "factory"
+      ],
+      "screening_status": "Needs human review",
+      "indoor_relevance": "Related indoor application"
+    },
+    {
+      "title": "Event-Camera Sensor-Driven Collision Urgency Estimation and Reactive Avoidance for Autonomous UAV Navigation",
+      "date": "2026-11-27",
+      "year": 2026,
+      "keywords": [
+        "event cameras",
+        "neuromorphic sensors",
+        "collision avoidance",
+        "UAV navigation",
+        "time-to-contact estimation",
+        "dynamic obstacle avoidance",
+        "indoor navigation",
+        "sliding window",
+        "actuator saturation"
+      ],
+      "summary": "Autonomous unmanned aerial vehicles (UAVs) or drones navigating in constrained and complex indoor environments require high-rate collision avoidance against fast dynamic obstacles, a scenario where altitude does not provide an escape route. Conventional cameras fail in these environments due to their inherent latency, fixed acquisition interval and motion blur. This limitation is overcome by neuromorphic event-camera sensors through asynchronous per-pixel brightness detection, ultra-low latency, high dynamic range and eliminating motion blur. Existing event-camera-based avoidance techniques often rely on heavy computation for dense clustering, ego-motion compensation and depth estimation. We propose a proportional urgency fast dynamic obstacle avoidance strategy that provides dynamic speed of the UAV based on the localised speed of the approaching obstacle without depth camera or heavy ego-motion compensation. The proposed approach replaces complex dense optical flow with a principal axial region-of-interest filter. By applying strict spatial bandpass filters of event blobs and checking temporal growth consistency over a 4-hit sliding window, a stable time-to-contact (TTC) metric is calculated. Obstacles approaching the UAV at high velocities trigger rapid image scale-growth, producing an immediate drop in remaining TTC. The controller translates this temporal urgency directly into a proportionally amplified lateral velocity response, commanding aggressive evasion speeds up to an actuator saturation limit of 5.0 m/s for imminent hazards, while scaling down to a gentle baseline drift for slower threats. The entire open-source pipeline was implemented natively in ROS 2 and evaluated via closed-loop physics simulations deployed on a HP ZBook powered by an Intel Core i7 processor in Gazebo Harmonic using an ESIM event generation framework. Empirical results confirm that a 10 m/s thrown projectile is successfully avoided with a stable minimum separation of 0.90 m.",
+      "url": "https://doi.org/10.3390/engproc2026163124",
+      "doi": "https://doi.org/10.3390/engproc2026163124",
+      "source": "International Electronic Conference on Sensors and Applications (ECSA)",
+      "indoor_evidence": [
+        "indoor",
+        "indoor"
+      ],
+      "screening_status": "Needs human review",
+      "indoor_relevance": "Related indoor application"
+    },
+    {
+      "title": "When Vision Falters: Vision-Language-Action Control for Indoor UAVs",
+      "date": "2026-12-02",
+      "year": 2026,
+      "keywords": [
+        "visual deterioration",
+        "auxiliary tasks",
+        "instruction following",
+        "UAV trajectory control"
+      ],
+      "summary": "In indoor applications such as inspection and search, unmanned aerial vehicles (UAVs) need to execute precise flight maneuvers following language instructions. However, visual degradation can weaken spatial and motion cues in observations, affecting the instruction-following accuracy and trajectory quality of vision-language-action (VLA) models. To mitigate this issue, we draw on cross-frame relationships in visual sequences and introduce the prediction of future correspondence distributions as an auxiliary task for action learning. Our method represents similarities between local features across frames as correspondence distributions, preserving relative similarity information among multiple candidate matches within each neighborhood. The auxiliary prediction objective is jointly optimized with the action prediction objective. We evaluate the method on IndoorUAV-VLA under different types and severity levels of visual degradation. The experimental results show the method's potential for improving indoor UAV control under degraded visual conditions.",
+      "url": "https://doi.org/10.48550/arxiv.2612.03092",
+      "doi": "https://doi.org/10.48550/arxiv.2612.03092",
+      "source": "arXiv",
+      "indoor_evidence": [
+        "Indoor",
+        "indoor",
+        "indoor"
       ],
       "screening_status": "Needs human review",
       "indoor_relevance": "Related indoor application"

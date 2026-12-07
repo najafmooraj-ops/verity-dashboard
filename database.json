@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-06T11:00:20+00:00",
+  "updated_at": "2026-12-07T11:19:45+00:00",
   "screening_criteria": {
     "aircraft_required": "UAV, UAS, unmanned aerial vehicle/system, drone, or aerial robot",
     "indoor_required": "Indoor, warehouse, factory, enclosed facility, racking, or indoor navigation evidence",
@@ -2472,6 +2472,143 @@
       ],
       "screening_status": "Needs human review",
       "indoor_relevance": "Related indoor application"
+    },
+    {
+      "title": "Drones in Automated and Robotized Internal Logistics: A Review of Optimization and Control Techniques",
+      "date": "2026-01-01",
+      "year": 2026,
+      "keywords": [
+        "unmanned aerial vehicles",
+        "intralogistics",
+        "warehouse automation",
+        "inventory management",
+        "task allocation",
+        "path planning",
+        "obstacle avoidance",
+        "indoor navigation",
+        "flight control",
+        "learning control",
+        "swarm coordination",
+        "human-drone interaction"
+      ],
+      "summary": "Drones have emerged as powerful tools for automation, real-time monitoring, and data collection, and their use in logistics continues to expand. In internal logistics, covering warehousing, inventory management, and intra-logistics tasks, drones offer opportunities to improve operational efficiency, accuracy, and cost-effectiveness. Despite these advantages, deploying drones in enclosed and cluttered indoor environments without Global Positioning System (GPS) requires reliable control and mission-level optimization strategies. This paper reviews recent approaches to drone mission control and optimization for internal logistics applications over the past decade. Drone applications are organized into three categories: inventory management, surveillance and inspection, and intra-logistics operations. For each category, we discuss key challenges spanning mission-level decision problems such as task allocation and path planning, and execution-level requirements such as navigation, obstacle avoidance, and flight control. We compare classical, robust, and adaptive control methods with emerging learning-based approaches, highlighting their advantages, limitations, and implementation challenges. Finally, we identify open issues and outline research directions related to swarm coordination and human–drone interaction, which are important for scalable deployment in modern internal logistics environments.",
+      "url": "https://doi.org/10.1109/access.2026.3692765",
+      "doi": "https://doi.org/10.1109/access.2026.3692765",
+      "source": "IEEE Access",
+      "indoor_evidence": [
+        "indoor",
+        "warehouse",
+        "indoor"
+      ],
+      "screening_status": "Needs human review",
+      "indoor_relevance": "Directly relevant"
+    },
+    {
+      "title": "Towards Autonomous Uwb-Based Uav Indoor Navigation",
+      "date": "2025-06-01",
+      "year": 2025,
+      "keywords": [
+        "unmanned aerial vehicles",
+        "indoor navigation",
+        "ultra-wideband",
+        "UWB positioning",
+        "drone localization",
+        "autonomous navigation",
+        "GPS-denied environments"
+      ],
+      "summary": "This paper presents a system for autonomous indoor navigation of the DJI Mini 3 drone by combining an Android-based control application with ultra-wideband (UWB) technology for precise localization. The development process involved two main phases: (1) enabling drone control and sensor access through the DJI Mobile SDK and (2) integrating UWB-based positioning data for reliable indoor navigation. Three autonomous navigation methods were designed and evaluated, each leveraging UWB data to a different extent. The results demonstrate that incorporating UWB significantly improves positioning accuracy for our solution compared to relying solely on the drone’s built-in sensors. Overall, this work highlights the potential of UWB technology to enhance drone operations in environments where GPS is unavailable, paving the way for advanced applications in indoor logistics, monitoring, and other industrial or service-oriented scenarios.",
+      "url": "https://doi.org/10.2478/aei-2025-0006",
+      "doi": "https://doi.org/10.2478/aei-2025-0006",
+      "source": "Acta Electrotechnica et Informatica",
+      "indoor_evidence": [
+        "Indoor",
+        "indoor",
+        "indoor",
+        "indoor",
+        "indoor",
+        "GPS-denied"
+      ],
+      "screening_status": "Needs human review",
+      "indoor_relevance": "Related indoor application"
+    },
+    {
+      "title": "RaDro: Indoor Drone Tracking Using Millimeter Wave Radar",
+      "date": "2024-08-22",
+      "year": 2024,
+      "keywords": [
+        "drone tracking",
+        "indoor positioning",
+        "millimeter-wave radar",
+        "drone detection",
+        "3D localization",
+        "motion recognition",
+        "clutter interference",
+        "GPS-denied environments"
+      ],
+      "summary": "Core to drone design is its ability to ascertain its location by utilizing onboard inertial sensors combined with GPS data. However, GPS is not always reachable, especially in challenging environments such as indoors. This paper proposes RaDro; a system that leverages millimeter-waves (mmWave) to precisely localize and track drones in indoor environments. Unlike commonly used alternative technologies, RaDro is cost-effective and can penetrate obstacles, a bonus in non-line-of-sight (NLoS) scenarios, which enhances its reliability for tracking objects in complex environments. It does this without the need for tags or anchors to be attached to the drone, achieving 3D tracking with just a single radar point, significantly streamlining the deployment process. Comprehensive experiments are conducted in different scenarios to evaluate RaDro's performance. These include employing different drone models with different sizes to execute a range of aerial manoeuvres across different flight arenas, each with its own settings and clutter, and encountering various LoS and NLoS scenarios in dynamic environments. The experiments aimed to assess the capabilities of the system to extract coarse-grained and fine-grained information for drone detection, motion recognition, and localization. The results showcase precise localization, achieving a 50% reduction in localization error compared to the conventional baseline. This localization accuracy remains resilient even when confronted with interference from other moving sources. The results also demonstrate the system's ability to accurately localize drones in NLoS scenarios where existing state-of-the-art optical technologies cannot work.",
+      "url": "https://doi.org/10.1145/3678549",
+      "doi": "https://doi.org/10.1145/3678549",
+      "source": "Proceedings of the ACM on Interactive Mobile Wearable and Ubiquitous Technologies",
+      "indoor_evidence": [
+        "Indoor",
+        "indoors",
+        "indoor",
+        "indoor",
+        "GPS-denied"
+      ],
+      "screening_status": "Needs human review",
+      "indoor_relevance": "Directly relevant"
+    },
+    {
+      "title": "Indoor Drone 3-D Tracking Using Reflected Light From Floor Surfaces",
+      "date": "2024-01-01",
+      "year": 2024,
+      "keywords": [
+        "3D tracking",
+        "received signal strength",
+        "drone camera",
+        "gimbal control",
+        "trajectory estimation",
+        "indoor positioning"
+      ],
+      "summary": "Because of the drone's penetration into our society, the demand for their indoor positioning has increased. However, its standard technology has not been established yet. This article describes an indoor 3-D tracking method for drones, using the drone's built-in camera to capture light reflected from the floor. Using a captured image and video data captured during the drone's flight, the proposed method can estimate the drone's position and trajectory. A drone's built-in camera is usually unable to capture light directly from ceiling light sources because of its limited field of view and gimbal angles. To address this problem, the proposed method captures the light indirectly, as the reflections from the floor of ceiling light-emitting diodes (LEDs), in the video stream acquired by its rolling-shutter camera. The 3-D position is estimated by calculating the received signal strength of each individual LED for a single video frame during the flight and fitting this data to a model generated by simulation images. In an indoor environment without external lights, we captured the reflected light from floor surfaces using the drone's camera under gimbal control and analyzed the captured images offline. Experimental results gave an absolute error of 0.34 m at the 90th percentile for 3-D positioning when hovering and using a single-frame image. For a linear flight path, the error was 0.31 m. The computation time for 3-D position estimation was 1.12 s. We also discussed limitations related to real-time and real-world applications, together with approaches to addressing these limitations.",
+      "url": "https://doi.org/10.1109/jispin.2024.3453775",
+      "doi": "https://doi.org/10.1109/jispin.2024.3453775",
+      "source": "IEEE Journal of Indoor and Seamless Positioning and Navigation",
+      "indoor_evidence": [
+        "Indoor",
+        "indoor",
+        "indoor",
+        "indoor",
+        "indoor"
+      ],
+      "screening_status": "Needs human review",
+      "indoor_relevance": "Directly relevant"
+    },
+    {
+      "title": "The Effectof Distance, Viewing Angle,and Static Time in Drone Image Detection Technology for Industrial Warehouse Inventory Scanning System",
+      "date": "2026-06-29",
+      "year": 2026,
+      "keywords": [
+        "warehouse inventory management",
+        "barcode detection",
+        "quadrotor",
+        "viewing angle",
+        "detection distance",
+        "YOLO",
+        "computer vision"
+      ],
+      "summary": "The rapid growth of automation and Industry 4.0 has increased the demand for efficient inventory management systems in industrial environments. Manual inventory inspection is time-consuming, laborintensive, and prone to human error, particularly in large warehouses and high-storage facilities. The objective of this study is to investigate the effect of distance, viewing angle, and static time in drone image detection technology for industrial warehouse inventory scanning systems. A low-cost quadcopter platform (DJI Tello) was employed, equipped with a camera system and controlled using Python-based programming. Image processing and barcode detection were performed using OpenCV and YOLO integrated with Pyzbar, enabling real-time identification and decoding of inventory labels. Experimental evaluations were conducted to analyze the effects of distance, viewing angle, and time-based static positioning on detection accuracy. Repeated experimental procedures showed results that demonstrated that the drone was able to reliably detect and decode barcodes within an optimal range of 30-50 cm, with 30 cm being the most consistent. The optimally detectable viewing angle is within 10 degrees of elevation, with 0 being the most consistent. The optimal time to be exposed to the barcode exceeds 1 second, with 2 seconds showing consistently adequate detectability. The findings confirm that UAVbased image detection systems offer a practical, cost-effective, and scalable solution for automated inventory monitoring. This study emphasizes the possibility of integrating drone technology with computer vision to enhance efficiency, accuracy, and safety in industrial inventory management applications.",
+      "url": "https://doi.org/10.30880/paat.2026.06.01.004",
+      "doi": "https://doi.org/10.30880/paat.2026.06.01.004",
+      "source": "Progress in Aerospace and Aviation Technology",
+      "indoor_evidence": [
+        "Warehouse",
+        "warehouse",
+        "warehouse"
+      ],
+      "screening_status": "Needs human review",
+      "indoor_relevance": "Directly relevant"
     }
   ]
 }

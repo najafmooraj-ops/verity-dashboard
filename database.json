@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-08T11:09:52+00:00",
+  "updated_at": "2026-12-09T11:50:44+00:00",
   "screening_criteria": {
     "aircraft_required": "UAV, UAS, unmanned aerial vehicle/system, drone, or aerial robot",
     "indoor_required": "Indoor, warehouse, factory, enclosed facility, racking, or indoor navigation evidence",
@@ -2609,6 +2609,54 @@
       ],
       "screening_status": "Needs human review",
       "indoor_relevance": "Directly relevant"
+    },
+    {
+      "title": "Rack-to-Bin Hierarchical Localization and Visual Refinement for Autonomous UAV Warehouse Inspection",
+      "date": "2026-12-06",
+      "year": 2026,
+      "keywords": [
+        "GPS-denied navigation",
+        "Gazebo simulation"
+      ],
+      "summary": "Autonomous unmanned aerial vehicles (UAVs) provide a flexible solution for inventory inspection in indoor warehouses, where GPS signals are often unavailable and storage racks are arranged in narrow aisles. This paper presents an integrated UAV inspection system based on a fiducial-anchored coarse-to-fine strategy. First, the UAV navigates toward the target rack using a LiDAR-based OctoMap and a collision-aware path planner. After reaching the rack area, a rack-level AprilTag is detected and combined with the known rack geometry to estimate the nominal position of the selected bin. Because small position errors can remain after global navigation, a proportional visual-servoing method uses the QR code position in the camera image to refine the final inspection pose before decoding. The system is evaluated in a custom Gazebo warehouse with narrow aisles. Under Point-LIO localization, the proposed method increases the capture success rate from 10.42% to 86.05% of eligible trials and reduces the mean per-axis capture errors to approximately 2.3 cm. Local visual refinement further reduces the image-space alignment error from 212.67 to 24.34 pixels. These simulation results show improved final viewpoint accuracy for UAV inventory inspection in GPS-denied warehouses.",
+      "url": "https://doi.org/10.48550/arxiv.2612.09481",
+      "doi": "https://doi.org/10.48550/arxiv.2612.09481",
+      "source": "arXiv",
+      "indoor_evidence": [
+        "Warehouse",
+        "indoor",
+        "warehouse",
+        "GPS-denied",
+        "GPS-denied"
+      ],
+      "screening_status": "Needs human review",
+      "indoor_relevance": "Directly relevant"
+    },
+    {
+      "title": "Reflection-Based Relative Localization for Cooperative UAV Teams Using Active Markers",
+      "date": "2026-10-29",
+      "year": 2026,
+      "keywords": [
+        "relative localization",
+        "active markers",
+        "specular reflection",
+        "multi-UAV",
+        "error propagation",
+        "indoor positioning",
+        "visual localization",
+        "rangefinder"
+      ],
+      "summary": "Reflections of active markers in the environment are a common source of ambiguity in onboard visual relative localization. This work presents a novel approach that exploits these typically unwanted reflections for onboard relative localization in heterogeneous multi-Uncrewed Aerial Vehicle (UAV) teams operating over specular, near-planar surfaces such as calm water and flat indoor floors. Using only a camera, active markers, and a single-beam rangefinder, the method requires no prior knowledge of robot size, marker configuration, or surface reflectance properties, and propagates the uncertainty introduced by surface irregularities, including those of dynamic water surfaces. We further characterize, analytically and experimentally, how surface tilt biases the estimate, and identify the slope range over which the level-surface assumption holds. Indoor multi-UAV and outdoor experiments validate the localization accuracy, demonstrating reliable operation across varying lighting conditions and greater effective range than state-of-the-art vision-based active-marker methods, with higher accuracy beyond 30 m.",
+      "url": "https://doi.org/10.1109/lra.2026.3748684",
+      "doi": "https://doi.org/10.1109/lra.2026.3748684",
+      "source": "IEEE Robotics and Automation Letters",
+      "indoor_evidence": [
+        "indoor",
+        "Indoor",
+        "indoor"
+      ],
+      "screening_status": "Needs human review",
+      "indoor_relevance": "Related indoor application"
     }
   ]
 }

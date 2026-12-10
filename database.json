@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-09T11:50:44+00:00",
+  "updated_at": "2026-12-10T11:55:00+00:00",
   "screening_criteria": {
     "aircraft_required": "UAV, UAS, unmanned aerial vehicle/system, drone, or aerial robot",
     "indoor_required": "Indoor, warehouse, factory, enclosed facility, racking, or indoor navigation evidence",
@@ -2653,6 +2653,110 @@
       "indoor_evidence": [
         "indoor",
         "Indoor",
+        "indoor"
+      ],
+      "screening_status": "Needs human review",
+      "indoor_relevance": "Related indoor application"
+    },
+    {
+      "title": "Ground-Centric Multi-Camera Infrared Localization and Closed-Loop Control for GPS-Denied Autonomous Micro-UAV Flight",
+      "date": "2027-01-01",
+      "year": 2027,
+      "keywords": [
+        "GPS-denied localization",
+        "micro UAV",
+        "autonomous flight control",
+        "direct linear transform",
+        "heading estimation",
+        "closed-loop tracking"
+      ],
+      "summary": "Deploying small unmanned aerial vehicles (UAVs) indoors, or beneath large structures, is still held back by one problem more than any other: how to control position when there is no satellite fix. That is unfortunate, because those are exactly the places, automated inspection, self-charging logistics, and similar persistent tasks, where such aircraft would be most useful. The usual remedy is to let the aircraft localize itself, with visual-inertial odometry or with simultaneous localization and mapping. Both work well, and both add weight, power draw, and computation that a small airframe can barely spare; commercial motion-capture rigs shift that cost into the environment instead, but they remain expensive and closed. We take the opposite route and move everything off the aircraft. In our system a stationary computer performs all perception, estimation, and control, and the drone carries nothing but three infrared light-emitting diodes. Four global-shutter cameras fixed to the ceiling watch these markers at 150 frames per second: a deterministic detector separates the diodes by exposure and intensity, a Direct Linear Transform recovers their position in three dimensions, falling back to a monocular estimate when only one camera sees the target, and a nine-state constant-acceleration Kalman filter turns the raw fixes into a smooth estimate of pose and velocity. We read heading straight from the cameras rather than trusting the flight controller’s inertial yaw, which drifts, so the rotation from world to body frame stays correct. The controller is a per-axis loop with velocity damping, integral anti-windup, and slew-rate limiting; it streams radio-control setpoints to a commercial flight controller over a 433 MHz serial link, moves without a bump between hovering and waypoint following, and sits beneath a layered safety state machine. Flown on real hardware, the system held its per-axis closed-loop tracking error to roughly seven to eleven centimeters, corresponding to about seventeen centimeters in three-dimensional norm, with a between-flight standard deviation of about two centimeters over repeated trials, and it continued to operate on as few as two cameras. ",
+      "url": "https://doi.org/10.32604/cmc.2026.088789",
+      "doi": "https://doi.org/10.32604/cmc.2026.088789",
+      "source": "Computers, materials & continua/Computers, materials & continua (Print)",
+      "indoor_evidence": [
+        "GPS-Denied",
+        "indoors",
+        "GPS-denied"
+      ],
+      "screening_status": "Needs human review",
+      "indoor_relevance": "Directly relevant"
+    },
+    {
+      "title": "Vision-based UAV Navigation via QR-encoded Setpoints with Fractional-order Control Strategies in GPS-denied Environments",
+      "date": "2026-12-05",
+      "year": 2026,
+      "keywords": [
+        "UAV navigation",
+        "QR code markers",
+        "visual servoing",
+        "GPS-denied environments",
+        "indoor navigation",
+        "fractional-order control",
+        "fractional order PID controller",
+        "hybrid control",
+        "attitude correction",
+        "monocular camera",
+        "hardware-in-the-loop"
+      ],
+      "summary": "This paper proposes a QR-coded visual servoing control of autonomous unmanned aerial vehicle movement in Global Positioning System–denied indoor settings, which solves the two-fold problem of fiducial-based navigation and attitude control during sporadic visual guidance. Quanser 3-degree-of-freedom Hover platform is a hardware-in-the-loop testbed that simulates translational dynamics on top of a real 3-degree-of-freedom hover platform. Spatial setpoints and navigation commands are coded as low-cost printed QR markers and decoded in real time by an onboard monocular camera; pixel offset reduction between the centroid of the markers detected and the optical center of the camera does attitude correction without GPS or an external ground station. Four controller architectures—proportional–integral–derivative, fractional-order proportional–integral–derivative, linear quadratic regulator, and fractional-order linear quadratic regulator—are implemented and tested singly and in hybrids with intermittent QR code detection. The experimental findings indicate that fractional-order controllers consistently achieve better tracking and oscillation control than integer-order controllers. The fractional-order proportional–integral–derivative–fractional-order linear quadratic regulator combination is most successful in overall performance, settling speed, steady-state error, and smooth convergence in both horizontal and vertical axes, confirming that adding fractional-order dynamics to both feedback and optimal control layers improves vision-guided unmanned aerial vehicle navigation in realistic Global Positioning System–denied environments.",
+      "url": "https://doi.org/10.1177/01423312261507745",
+      "doi": "https://doi.org/10.1177/01423312261507745",
+      "source": "Transactions of the Institute of Measurement and Control",
+      "indoor_evidence": [
+        "GPS-denied",
+        "indoor",
+        "GPS-denied",
+        "indoor"
+      ],
+      "screening_status": "Needs human review",
+      "indoor_relevance": "Directly relevant"
+    },
+    {
+      "title": "Integration of drones to support the agility of production systems in the context of industry 4.0",
+      "date": "2025-12-08",
+      "year": 2025,
+      "keywords": [
+        "unmanned aerial vehicles",
+        "intralogistics",
+        "Industry 4.0",
+        "last-mile delivery",
+        "drone routing",
+        "conflict management",
+        "simulation",
+        "warehouse logistics",
+        "decision support framework"
+      ],
+      "summary": "Intégration des drones pour supporter l'agilité des systèmes de production dans le contexte d'industrie 4.0 Cette thèse explore l’intégration des drones dans les systèmes de production agiles, en mettant l’accent sur leur rôle comme outils de soutien pour l’intralogistique. Alors que les robots au sol sont largement utilisés comme systèmes flexibles de manutention, leur efficacité reste limitée dans des environnements dynamiques nécessitant des livraisons unitaires. Les drones, initialement conçus pour la surveillance, présentent un potentiel pour assurer le transport rapide d’objets légers et accroître la réactivité dans des contextes de production et d’entreposage hautement personnalisés. Leur adoption implique toutefois de relever plusieurs défis d’ordre opérationnel, organisationnel, économique et législatif. Pour accompagner la prise de décision, ce travail propose un cadre d’adoption des Technologies Avancées de Production permettant aux responsables d’évaluer faisabilité et rentabilité selon trois axes : économique, organisationnel et opérationnel. À travers des outils de simulation, l’étude évalue la performance des drones dans des conditions réalistes et développe une architecture système intégrant communication, planification, routage et gestion des conflits. Ainsi, cette recherche positionne les drones comme compléments intralogistiques capables de renforcer agilité, efficacité et compétitivité dans les environnements de l’Industrie 4.0.",
+      "url": "https://doi.org/10.70675/5949ba74zaa6bz4894za9bez829bdbf2b057",
+      "doi": "https://doi.org/10.70675/5949ba74zaa6bz4894za9bez829bdbf2b057",
+      "source": "theses.fr (ABES)",
+      "indoor_evidence": [
+        "warehouse"
+      ],
+      "screening_status": "Needs human review",
+      "indoor_relevance": "Directly relevant"
+    },
+    {
+      "title": "Wireless charging for indoor drones: an optimal placement strategy",
+      "date": "2024-06-01",
+      "year": 2024,
+      "keywords": [
+        "wireless charging",
+        "indoor drones",
+        "charging station location",
+        "battery life",
+        "coverage optimization",
+        "NP-hard optimization",
+        "optimization algorithms"
+      ],
+      "summary": "Today, we can easily utilize drones to perform a wide range of tasks, whether by employing semi or fully autonomous flight modes or controlling them remotely. However, a significant drawback of current drone deployment methods is the limited operational time due to battery constraints. To address the battery limitations of indoor drones, a solution is proposed wherein wireless chargers are strategically placed within the coverage area of the drones' flight paths. This research paper presents an optimization algorithm that determines the ideal number of wireless charging stations needed to cover the entire area to ensure continuous charging capability throughout the flight. This work proposes an optimization framework that effectively solves this non-deterministic polynomial-time hardness problem. The algorithm is assessed by comparing its results with those of other algorithms. To evaluate the performance of our proposed approach, we compared several recent algorithms. Our algorithm has demonstrated superior speed compared to other algorithms.",
+      "url": "https://doi.org/10.22105/jarie.2024.408960.1556",
+      "doi": "https://doi.org/10.22105/jarie.2024.408960.1556",
+      "source": "Journal of Applied  Research on Industrial Engineering",
+      "indoor_evidence": [
+        "indoor",
+        "indoor",
         "indoor"
       ],
       "screening_status": "Needs human review",

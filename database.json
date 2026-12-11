@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-10T11:55:00+00:00",
+  "updated_at": "2026-12-11T11:45:05+00:00",
   "screening_criteria": {
     "aircraft_required": "UAV, UAS, unmanned aerial vehicle/system, drone, or aerial robot",
     "indoor_required": "Indoor, warehouse, factory, enclosed facility, racking, or indoor navigation evidence",
@@ -2761,6 +2761,91 @@
       ],
       "screening_status": "Needs human review",
       "indoor_relevance": "Related indoor application"
+    },
+    {
+      "title": "Impact of AprilTag Detection Latency on Energy Consumption and Carbon Emissions in Indoor Micro-UAV Inventory Systems",
+      "date": "2026-11-01",
+      "year": 2026,
+      "keywords": [
+        "micro UAV",
+        "CO2 emissions",
+        "GNSS-denied environments",
+        "lighting conditions",
+        "energy efficiency"
+      ],
+      "summary": "Indoor warehouse inventory systems increasingly employ micro-unmanned aerial vehicles (micro-UAVs) operating in GNSS-denied environments using vision-based fiducial markers. While previous studies have primarily focused on detection accuracy and localization performance, the influence of perception latency on operational energy demand and environmental impact remains largely unexplored. This study experimentally investigates how AprilTag detection latency under varying viewing distances, yaw orientations, and illumination conditions propagates into hover energy consumption and associated carbon emissions during indoor inventory operations. A full-factorial experimental design comprising 270 trials was conducted by varying viewing distance (0.5-1.5 m), yaw orientation (0°-30°), and illumination level. Detection performance was evaluated using TTFD and detection success rate, with statistical significance assessed through multi-factor ANOVA. Detection latency was translated into hover energy consumption using a validated steady-hover power model and subsequently converted into equivalent CO2 emissions using a grid emission factor. The results indicate that yaw orientation significantly affects detection latency (p = 0.0059), with a 15° misalignment increasing TTFD by approximately 0.35 s, corresponding to an additional energy demand of about 4 J per detection event. Under degraded viewing conditions, detection reliability decreased to approximately 60 %, increasing the expected energy demand per successful detection by more than three times. These latency-induced energy penalties also resulted in proportional increases in estimated carbon emissions during repeated inspection operations. The findings demonstrate that perception latency is not only a sensing performance metric but also an operational factor influencing energy efficiency and environmental sustainability. The proposed perception-energy-emissions framework provides a basis for incorporating vision-system performance into the sustainable design and operation of indoor UAV inventory systems.",
+      "url": "https://doi.org/10.3303/cet26129078",
+      "doi": "https://doi.org/10.3303/cet26129078",
+      "source": "Chemical engineering transactions",
+      "indoor_evidence": [
+        "Indoor",
+        "Indoor",
+        "warehouse",
+        "indoor",
+        "indoor"
+      ],
+      "screening_status": "Needs human review",
+      "indoor_relevance": "Directly relevant"
+    },
+    {
+      "title": "What is buzzing around me? Assessing the influence of indoor unmanned aerial vehicles on human cognitive performance and well-being",
+      "date": "2025-02-12",
+      "year": 2025,
+      "keywords": [
+        "unmanned aerial vehicles",
+        "human factors",
+        "cognitive performance",
+        "well-being",
+        "flow experience",
+        "cognitive effort",
+        "psychological strain",
+        "noise distraction",
+        "flight path",
+        "workplace technology adoption"
+      ],
+      "summary": "Unmanned Aerial Vehicles (UAVs) are becoming increasingly common in both everyday life and professional contexts. The present study investigates the human factors that have to be considered in the adoption of UAVs in practice. In a one-factorial design, the impact of UAV indoor flights on human cognitive performance and well-being were analyzed. Fourty-eight participants were divided into an experimental (EG) and a control group (CG) and completed the Work Efficiency Test. In the EG, UAVs flew different path trajectories indoors behind a safety net. Additionally, flow experience, mental effort, and mental strain were measured. Results show that the EG performed marginally worse on the Work Efficiency Test than the CG and experienced less flow during task processing. Additional qualitative interviews showed that participants felt distracted by UAV noise and flight trajectories. Our results corroborate that the human factor cognitive performance should be considered in the implementation of UAV technology in the workplace.",
+      "url": "https://doi.org/10.1016/j.apergo.2025.104476",
+      "doi": "https://doi.org/10.1016/j.apergo.2025.104476",
+      "source": "Applied Ergonomics",
+      "indoor_evidence": [
+        "indoor",
+        "indoor",
+        "indoors"
+      ],
+      "screening_status": "Needs human review",
+      "indoor_relevance": "Related indoor application"
+    },
+    {
+      "title": "Data-driven multi-objective optimization for resilient humanitarian logistics under disaster uncertainty",
+      "date": "2026-12-07",
+      "year": 2026,
+      "keywords": [
+        "humanitarian logistics",
+        "disaster resilience",
+        "multi-objective optimization",
+        "inventory policy",
+        "drone monitoring",
+        "aerial surveillance",
+        "scenario generation",
+        "demand variability",
+        "regional prioritization",
+        "NSGA-II",
+        "grey wolf optimizer",
+        "epsilon-constraint method",
+        "Pareto optimal solutions",
+        "mixed-integer nonlinear programming",
+        "Mashhad"
+      ],
+      "summary": "This study develops an integrated data-enabled multi-objective optimization framework for designing resilient humanitarian logistics networks under disaster uncertainty. The proposed model jointly determines warehouse activation, supplier assignment, inventory policies, and smart monitoring infrastructure deployment across disaster-prone regions, while linking truck-based relief distribution with drone-enabled aerial monitoring and information support. The methodological innovation lies in a two-layer data-to-decision architecture. In the first layer, multi-source urban spatial attributes, including GIS, demographic, land-use, accessibility, and vulnerability indicators, are transformed through Step-wise Weight Assessment Ratio Analysis–Weighted Aggregated Sum Product Assessment (SWARA–WASPAS) into regional priority coefficients. In the second layer, demand means and variances, interregional demand correlations, and monitoring-device reliability parameters calibrate scenario generation, inventory buffers, operational-risk evaluation, and effective monitoring coverage. These data-derived inputs are embedded in a four-objective optimization model that minimizes total cost, response time, and operational risk while maximizing service coverage. Consequently, the data directly influence regional prioritization and the resulting location–allocation–inventory–monitoring decisions rather than serving solely as descriptive case-study information. Uncertainty is represented through scenario-based demand variation and monitoring-device reliability. Because the resulting formulation is a mixed-integer nonlinear multi-objective problem, a hybrid optimization methodology combining non-dominated sorting genetic algorithm II (NSGA-II) and Grey Wolf Optimizer (GWO) mechanisms is developed for large-scale instances, while the exact ε-constraint method generates benchmark Pareto solutions for small-scale instances. The Mashhad City case study demonstrates that the framework produces spatially efficient, resilient, and interpretable network configurations for infrastructure deployment, warehouse placement, and supplier allocation. Sensitivity analysis further indicates that the sel",
+      "url": "https://doi.org/10.1016/j.trd.2026.105782",
+      "doi": "https://doi.org/10.1016/j.trd.2026.105782",
+      "source": "Transportation Research Part D Transport and Environment",
+      "indoor_evidence": [
+        "warehouse",
+        "warehouse"
+      ],
+      "screening_status": "Needs human review",
+      "indoor_relevance": "Directly relevant"
     }
   ]
 }

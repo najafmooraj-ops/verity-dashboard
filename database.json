@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-14T12:02:21+00:00",
+  "updated_at": "2026-12-15T11:49:49+00:00",
   "screening_criteria": {
     "aircraft_required": "UAV, UAS, unmanned aerial vehicle/system, drone, or aerial robot",
     "indoor_required": "Indoor, warehouse, factory, enclosed facility, racking, or indoor navigation evidence",
@@ -2846,6 +2846,30 @@
       ],
       "screening_status": "Needs human review",
       "indoor_relevance": "Directly relevant"
+    },
+    {
+      "title": "ReMemGeo: Recurrent Memory of Geometry for UAV Navigation",
+      "date": "2026-12-12",
+      "year": 2026,
+      "keywords": [
+        "UAV navigation",
+        "recurrent memory",
+        "language-guided navigation",
+        "vision-language models",
+        "depth reconstruction",
+        "memory enhancement",
+        "spatial memory",
+        "target occlusion"
+      ],
+      "summary": "Language-guided UAV navigation requires integrating current observations with historical spatial information to plan flight paths that meet task requirements and environmental constraints. Existing methods often rely on pretrained vision language models (VLMs) with limited native support for geometry and continuous actions. Memory augmented approaches incorporate historical observations, but structured memory storage can grow with episode length, while sliding windows discard early observations. We propose ReMemGeo-Nav, which learns to retain navigation-relevant spatial information in fixed-size recurrent memory under joint depth reconstruction and navigation supervision. An action network uses this memory to predict continuous 4DoF actions. To strengthen the model's ability to use historical spatial information in complex navigation tasks, we further introduce ReMemGeo-Bench, a UAV navigation dataset with six task categories covering precise spatial control and history dependent tasks such as navigation under target occlusion and return navigation. ReMemGeo-Nav outperforms the compared models on indoor and outdoor benchmarks. Further training on ReMemGeo-Bench raises success rates on these datasets to 58.25% and 90.84%, respectively, while improving performance across all six ReMemGeo-Bench categories.",
+      "url": "https://openalex.org/W7252307718",
+      "doi": null,
+      "source": "arXiv",
+      "indoor_evidence": [
+        "indoor"
+      ],
+      "screening_status": "Needs human review",
+      "indoor_relevance": "Related indoor application"
     }
   ]
 }

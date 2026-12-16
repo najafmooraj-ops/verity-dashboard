@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-15T11:49:49+00:00",
+  "updated_at": "2026-12-16T10:57:35+00:00",
   "screening_criteria": {
     "aircraft_required": "UAV, UAS, unmanned aerial vehicle/system, drone, or aerial robot",
     "indoor_required": "Indoor, warehouse, factory, enclosed facility, racking, or indoor navigation evidence",
@@ -2864,6 +2864,58 @@
       "summary": "Language-guided UAV navigation requires integrating current observations with historical spatial information to plan flight paths that meet task requirements and environmental constraints. Existing methods often rely on pretrained vision language models (VLMs) with limited native support for geometry and continuous actions. Memory augmented approaches incorporate historical observations, but structured memory storage can grow with episode length, while sliding windows discard early observations. We propose ReMemGeo-Nav, which learns to retain navigation-relevant spatial information in fixed-size recurrent memory under joint depth reconstruction and navigation supervision. An action network uses this memory to predict continuous 4DoF actions. To strengthen the model's ability to use historical spatial information in complex navigation tasks, we further introduce ReMemGeo-Bench, a UAV navigation dataset with six task categories covering precise spatial control and history dependent tasks such as navigation under target occlusion and return navigation. ReMemGeo-Nav outperforms the compared models on indoor and outdoor benchmarks. Further training on ReMemGeo-Bench raises success rates on these datasets to 58.25% and 90.84%, respectively, while improving performance across all six ReMemGeo-Bench categories.",
       "url": "https://openalex.org/W7252307718",
       "doi": null,
+      "source": "arXiv",
+      "indoor_evidence": [
+        "indoor"
+      ],
+      "screening_status": "Needs human review",
+      "indoor_relevance": "Related indoor application"
+    },
+    {
+      "title": "Lightweight hybrid-attention concrete crack detection from close-range UAV imagery and geometric parameter estimation",
+      "date": "2026-12-15",
+      "year": 2026,
+      "keywords": [
+        "concrete crack detection",
+        "UAV imagery",
+        "CNN-Transformer",
+        "lightweight segmentation",
+        "geometric parameter estimation",
+        "crack width estimation",
+        "depthwise separable convolution",
+        "multi-scale feature fusion",
+        "skeletonization",
+        "Euclidean distance transform",
+        "crack tortuosity",
+        "edge deployment"
+      ],
+      "summary": "This paper proposes a lightweight CNN-Transformer crack-detection method that integrates close-range UAV imaging with geometric parameter estimation for concrete surface inspection. UAV images undergo distortion correction, quality screening, and region-wise scale calibration. A lightweight depthwise-separable convolutional encoder extracts local texture features, while a hierarchical window-based Transformer captures long-range crack continuity. Multi-scale feature fusion and a boundary-aware decoder generate crack-probability masks under a composite loss combining BCE, Dice, and boundary losses. Crack width is estimated via skeletonization and Euclidean distance transform with region-wise scale calibration, yielding physical length, width, area, and tortuosity. Using 700 high-resolution UAV images and indoor loading specimens, the proposed method achieves a Dice coefficient of 0.89, an IoU of 0.80, and a boundary F1 of 0.81 on the independent test set, outperforming DeepLabV3+ and SegFormer-B0 by 5.4% and 3.5% in Dice, respectively. The crack-width measurement yields an MAE of 0.08 mm and an RMSE of 0.11 mm for cracks wider than 0.2 mm. The network contains 4.6 M parameters and runs at 58 FPS on a single GPU, confirming its suitability for UAV-based edge deployment.",
+      "url": "https://doi.org/10.3389/fmats.2026.2037486",
+      "doi": "https://doi.org/10.3389/fmats.2026.2037486",
+      "source": "Frontiers in Materials",
+      "indoor_evidence": [
+        "indoor"
+      ],
+      "screening_status": "Needs human review",
+      "indoor_relevance": "Related indoor application"
+    },
+    {
+      "title": "ReMemGeo: Recurrent Memory of Geometry for UAV Navigation",
+      "date": "2026-12-12",
+      "year": 2026,
+      "keywords": [
+        "UAV navigation",
+        "recurrent memory",
+        "language-guided navigation",
+        "vision-language models",
+        "depth reconstruction",
+        "memory enhancement",
+        "spatial memory",
+        "target occlusion"
+      ],
+      "summary": "Language-guided UAV navigation requires integrating current observations with historical spatial information to plan flight paths that meet task requirements and environmental constraints. Existing methods often rely on pretrained vision language models (VLMs) with limited native support for geometry and continuous actions. Memory augmented approaches incorporate historical observations, but structured memory storage can grow with episode length, while sliding windows discard early observations. We propose ReMemGeo-Nav, which learns to retain navigation-relevant spatial information in fixed-size recurrent memory under joint depth reconstruction and navigation supervision. An action network uses this memory to predict continuous 4DoF actions. To strengthen the model's ability to use historical spatial information in complex navigation tasks, we further introduce ReMemGeo-Bench, a UAV navigation dataset with six task categories covering precise spatial control and history dependent tasks such as navigation under target occlusion and return navigation. ReMemGeo-Nav outperforms the compared models on indoor and outdoor benchmarks. Further training on ReMemGeo-Bench raises success rates on these datasets to 58.25% and 90.84%, respectively, while improving performance across all six ReMemGeo-Bench categories.",
+      "url": "https://doi.org/10.48550/arxiv.2612.20068",
+      "doi": "https://doi.org/10.48550/arxiv.2612.20068",
       "source": "arXiv",
       "indoor_evidence": [
         "indoor"

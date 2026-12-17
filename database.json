@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-16T10:57:35+00:00",
+  "updated_at": "2026-12-17T16:33:02+00:00",
   "screening_criteria": {
     "aircraft_required": "UAV, UAS, unmanned aerial vehicle/system, drone, or aerial robot",
     "indoor_required": "Indoor, warehouse, factory, enclosed facility, racking, or indoor navigation evidence",
@@ -2918,6 +2918,29 @@
       "doi": "https://doi.org/10.48550/arxiv.2612.20068",
       "source": "arXiv",
       "indoor_evidence": [
+        "indoor"
+      ],
+      "screening_status": "Needs human review",
+      "indoor_relevance": "Related indoor application"
+    },
+    {
+      "title": "Three-Dimensional Path Planning for Urban Low-Altitude UAVs Under Dual-Receptor Combined Noise-Margin Constraints",
+      "date": "2026-12-15",
+      "year": 2026,
+      "keywords": [
+        "UAV path planning",
+        "noise margin",
+        "dueling double deep Q-network",
+        "reinforcement learning",
+        "A* algorithm",
+        "source level"
+      ],
+      "summary": "We propose an adaptive-constraint-corridor-guided dueling double deep Q-network (ACC-DDQN) for urban unmanned aerial vehicle (UAV) path planning under dual-receptor noise constraints, using an A* backbone and a pre-training acoustic feasibility certificate (AFC). The AFC assesses feasibility only within the current adaptive corridor and at the selected acoustic feasibility level. At levels other than F0, the method finds a feasible path that minimizes the cumulative margin-deficit cost under progressively relaxed acoustic constraints. Such a path may still contain noise exceedances. In the mixed-functional-zone experiment, ACC-DDQN reduced route length, cumulative exceedance depth, and turn count relative to Dueling-DDQN by (32.18 ± 8.76)%, (53.00 ± 23.10)%, and (83.31 ± 4.85)%, respectively (mean ± sample standard deviation across six pairs matched by random seed, unadjusted p = 0.03 for all three comparisons). The ablation experiments showed that the AFC reduced cumulative exceedance depth, which then remained unchanged across L1–L4. The corridor constraint, compliance penalty, and route post-processing improved search efficiency, increased the mean combined noise margin, and reduced redundant turns, respectively. In the functional-zone experiments, relaxing the uniform noise limits generally shortened routes and increased the mean combined noise margin. As the source level increased from 83 to 92 dB, route length and noise exceedance increased. The method supports preflight acoustic feasibility screening. All calculations used an outdoor-to-indoor level correction of 21 dB. At a source level of 95 dB, with all other settings held constant, no path connecting the start and goal was found, so reinforcement learning training was not initiated. Route feasibility at 95 dB needs to be reassessed across the 10.0–27.8 dB range of outdoor-to-indoor level corrections. A node-by-node analysis of the resulting routes showed that ground receptors controlled the combined noise margin at most nodes and that building-facade receptors controlled it at a minority of nodes.",
+      "url": "https://doi.org/10.3390/drones10120930",
+      "doi": "https://doi.org/10.3390/drones10120930",
+      "source": "Drones",
+      "indoor_evidence": [
+        "indoor",
         "indoor"
       ],
       "screening_status": "Needs human review",

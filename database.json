@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-19T15:28:35+00:00",
+  "updated_at": "2026-12-20T15:41:24+00:00",
   "screening_criteria": {
     "aircraft_required": "UAV, UAS, unmanned aerial vehicle/system, drone, or aerial robot",
     "indoor_required": "Indoor, warehouse, factory, enclosed facility, racking, or indoor navigation evidence",
@@ -2942,6 +2942,33 @@
       "indoor_evidence": [
         "indoor",
         "indoor"
+      ],
+      "screening_status": "Needs human review",
+      "indoor_relevance": "Related indoor application"
+    },
+    {
+      "title": "Path planning for mine rescue UAVs using an improved jellyfish search algorithm and an artificial potential field",
+      "date": "2026-12-01",
+      "year": 2026,
+      "keywords": [
+        "mine rescue",
+        "UAV path planning",
+        "jellyfish search algorithm",
+        "artificial potential field",
+        "3D path planning",
+        "GPS-denied navigation",
+        "Lévy flight",
+        "chaotic initialization",
+        "dynamic obstacles",
+        "coal mine rescue"
+      ],
+      "summary": "Path planning is critical for ensuring the safe navigation of unmanned aerial vehicles (UAVs) during mine rescue operations, particularly in narrow and GPS-denied underground roadways. In this study, the improved artificial jellyfish search (IJS) algorithm was combined with an artificial potential field (APF) method to enable three-dimensional path planning in an underground mine environment. A three-dimensional (3D) underground mine environment was then constructed for the algorithmic simulation. An evaluation function was developed to assess the quality of the generated paths in hazardous areas, with lower evaluation values indicating better performance. The IJS algorithm incorporates three complementary strategies, namely, chaotic initialization, Gaussian mutation, and Lévy-flight perturbation, to improve the balance between global exploration and local exploitation. The IJS was then coupled with the APF method to form a unified global–local path-planning framework. Simulation experiments were conducted under static- and dynamic-obstacle conditions using particle swarm optimization (PSO), the original jellyfish search (JS) algorithm, and the proposed IJS algorithm. In the static-obstacle scenario, IJS achieved an evaluation value of 0.8540, compared with 0.9450 for PSO and 0.8918 for JS. In the dynamic-obstacle scenario, IJS achieved 0.8767, compared with 0.9761 for PSO and 0.9014 for JS. The proposed method generated smoother paths and maintained greater clearance from obstacle threat regions than the comparison methods. Across the static and dynamic scenarios, the evaluation value M ( n ) was reduced by 9.6%–10.2% compared with PSO and by 2.7%–4.2% compared with JS. Compared with PSO, the proposed method also reduced the threat probability by 23.1% and 6.1% in the static and dynamic scenarios, respectively. Finally, the algorithm was deployed on a custom-built UAV platform with stereo visual-inertial fusion and validated in a 300 m underground tunnel at the Dahaize Coal Mine.",
+      "url": "https://doi.org/10.1016/j.ess.2026.100025",
+      "doi": "https://doi.org/10.1016/j.ess.2026.100025",
+      "source": "Energy and Safety Science",
+      "indoor_evidence": [
+        "GPS-denied",
+        "GPS-denied"
       ],
       "screening_status": "Needs human review",
       "indoor_relevance": "Related indoor application"

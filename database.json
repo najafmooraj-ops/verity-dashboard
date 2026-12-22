@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-21T19:48:47+00:00",
+  "updated_at": "2026-12-22T17:33:25+00:00",
   "screening_criteria": {
     "aircraft_required": "UAV, UAS, unmanned aerial vehicle/system, drone, or aerial robot",
     "indoor_required": "Indoor, warehouse, factory, enclosed facility, racking, or indoor navigation evidence",
@@ -2968,6 +2968,50 @@
       "source": "Energy and Safety Science",
       "indoor_evidence": [
         "GPS-denied",
+        "GPS-denied"
+      ],
+      "screening_status": "Needs human review",
+      "indoor_relevance": "Related indoor application"
+    },
+    {
+      "title": "TriNav-UAV: Benchmarking Task-Dependent Behavior in Aerial Vision-Language Navigation",
+      "date": "2026-12-19",
+      "year": 2026,
+      "keywords": [
+        "UAV navigation",
+        "benchmark dataset",
+        "object semantics",
+        "autonomous drones",
+        "indoor navigation"
+      ],
+      "summary": "Indoor aerial Vision-and-Language Navigation (Aerial VLN) is a fundamental capability for autonomous drones operating in complex 3D environments. It encompasses three distinct tasks: Category ObjectNav (CatON), Instance ObjectNav (InsON), and Route-following VLN (RfVLN). The same object may play different roles across these tasks, leading to different navigation decisions. However, existing benchmarks typically evaluate these tasks independently in different scenes, making it difficult to disentangle the effects of target semantics from those of scene variations on agent actions. To address this limitation, we introduce TriNav-UAV, a unified benchmark connecting the three tasks through paired trajectories. It provides synchronized front-view RGB-D and omnidirectional LiDAR observations with trajectory-aligned object-state associations. By matching scenes and initial poses across tasks, TriNav-UAV isolates how changing object semantics influence agent actions while physical conditions remain fixed. Behavioral evaluations reveal that agents can identify targets under different task requirements, yet struggle to translate target recognition into task-appropriate navigation decisions. To address this gap, we further introduce HOVER, a framework that leverages complementary RGB-D and LiDAR to derive task-conditioned spatial evidence priors that guide navigation policies. Extensive experiments on unseen scenes show that HOVER improves navigation performance across different architectures. The code and dataset will be publicly released.",
+      "url": "https://openalex.org/W7253928234",
+      "doi": null,
+      "source": "arXiv",
+      "indoor_evidence": [
+        "Indoor",
+        "indoor"
+      ],
+      "screening_status": "Needs human review",
+      "indoor_relevance": "Related indoor application"
+    },
+    {
+      "title": "Digital Twin Inspection of Box-Girder Undersides with Perforated Diaphragms Using Confined-Space Drone and MLLM",
+      "date": "2026-12-20",
+      "year": 2026,
+      "keywords": [
+        "multimodal large language models",
+        "bridge deck inspection",
+        "defect detection",
+        "GPS-denied environments"
+      ],
+      "summary": "Inspection of box-girder undersides with diaphragm openings remains challenging because the work area is GPS-denied, cluttered, and poorly lit, and many critical surfaces cannot be safely reached by conventional UAVs or line-of-sight cameras. While modern confined-space indoor drones (e.g., Flyability Elios 3) enable collision-tolerant navigation and simultaneous LiDAR-SLAM mapping under bridge decks, the resulting videos and 3D models still require substantial manual interpretation to identify structural components, locate defects, and compile inspection reports. This paper proposes a practical workflow that couples an Elios 3 inspection platform with a multimodal large language model (MLLM) to automate (i) component-level understanding of box-girder undersides (deck slab, webs, ribs, diaphragms with openings, utilities), (ii) defect identification and attribution (crack, spalling, corrosion staining, seepage/efflorescence), and (iii) generation of geo-tagged, human-readable findings. The MLLM is prompted in two stages and constrained by a bridge-specific ontology; its structured outputs are fused with LiDAR-derived camera poses to produce annotated images and location-aware narratives. A pilot deployment on the Xiasha Bridge (Hangzhou, China) demonstrates end-to-end report generation from short inspection videos (≈1 min) without bespoke model training. The proposed approach provides a path toward faster, more consistent, and more scalable underside inspections, while preserving engineer-in-the-loop verification for safety-critical decisions.",
+      "url": "https://doi.org/10.66408/convr.2026.27116",
+      "doi": "https://doi.org/10.66408/convr.2026.27116",
+      "source": "Proceedings of Smart and Sustainable Built Environment Conference Series",
+      "indoor_evidence": [
+        "GPS-denied",
+        "indoor",
         "GPS-denied"
       ],
       "screening_status": "Needs human review",

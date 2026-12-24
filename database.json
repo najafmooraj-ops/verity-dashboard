@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-23T17:15:28+00:00",
+  "updated_at": "2026-12-24T17:16:02+00:00",
   "screening_criteria": {
     "aircraft_required": "UAV, UAS, unmanned aerial vehicle/system, drone, or aerial robot",
     "indoor_required": "Indoor, warehouse, factory, enclosed facility, racking, or indoor navigation evidence",
@@ -3013,6 +3013,132 @@
         "GPS-denied",
         "indoor",
         "GPS-denied"
+      ],
+      "screening_status": "Needs human review",
+      "indoor_relevance": "Related indoor application"
+    },
+    {
+      "title": "In drones we trust!? Insights into mental model formation, trust development, and behavioural outcomes in autonomous technology: the case of human-drone interaction",
+      "date": "2026-12-22",
+      "year": 2026,
+      "keywords": [
+        "human-drone interaction",
+        "mental models",
+        "trust in autonomous systems",
+        "intralogistics",
+        "warehouse automation",
+        "situational trust",
+        "intention to use",
+        "user behavior",
+        "technology acceptance"
+      ],
+      "summary": "As autonomous drones become integrated into intralogistics, understanding how users develop mental models and trust in these systems is critical. This study investigates changes in mental models, trust, and behaviour during brief human-drone interaction in a warehouse mock-up. Among nineteen participants, measures were collected before, during, after, and a few weeks post-interaction. Perceived mental model accuracy, intention to use, and ethical trust increased post-interaction. Situational trust and comfort proximity showed no significant changes. Exploratory lagged correlations showed a positive, but non-significant association pattern between post-interaction perceived mental model accuracy and several trust dimensions at follow-up. Semantic representations remained primarily technical-functional. The findings raise the possibility that mental models and trust may develop on different time scales. Based on our findings, we tentatively propose a Theory of the Artificial Mind: A cognitive representation through which users infer an autonomous system's capabilities, limitations, and behavioural patterns to anticipate its future actions.",
+      "url": "https://doi.org/10.1080/00140139.2026.2779754",
+      "doi": "https://doi.org/10.1080/00140139.2026.2779754",
+      "source": "Ergonomics",
+      "indoor_evidence": [
+        "warehouse",
+        "warehouse"
+      ],
+      "screening_status": "Needs human review",
+      "indoor_relevance": "Directly relevant"
+    },
+    {
+      "title": "Thrust-Coupled Downwash-Aware Multi-UAV Swarm Control Under Actuator Saturation",
+      "date": "2026-12-22",
+      "year": 2026,
+      "keywords": [
+        "rotor downwash",
+        "actuator saturation",
+        "directed acyclic graphs",
+        "exact penalty method",
+        "disturbance compensation",
+        "NVIDIA Isaac Sim"
+      ],
+      "summary": "Dense multi-layer indoor quadrotor crossings expose lower vehicles to stacked rotor downwash exceeding attitude-mixer headroom even under exact disturbance observers. Existing planners enforce conservative vertical exclusion or treat downwash purely as an exogenous disturbance. We present a thrust-coupled 20 Hz predictive safety filter exploiting wake dependence on upper-vehicle thrust. Modeling delayed downwash as a nilpotent directed acyclic graph yields a sparse lifted strictly convex quadratic program (QP) coordinating anticipatory upper-vehicle unloading with lower-vehicle pre-compensation under bidirectional X-mixer limits, causal ESC-FIFO and momentum-observer filtering, and exact-penalty intermediate pad slacks preserving hard physical barriers and terminal constraints. For the nominal discrete-time model, we prove finite-series inversion, zero-underestimation zero-order-hold (ZOH) braking, feasibility enlargement over hover-floor control (strict on LP witnesses), and conditional one-step ZOH invariance with bidirectional slew-feasible braking. Solved via single-threaded Clarabel with four-part KKT checks, the filter passes 6/6 core 6-DoF crossings within 50 ms (zero overruns, zero realized idle clips) versus 0/6 classical and recent SOTA baselines, 0/6--1/6 ablations, 4/6 RTI-SQP, and 2/6 SQP, passes 7/7 topologies (3--12 quadrotors), transfers zero-shot 6/6 to NVIDIA Isaac Sim 6.0.1 PhysX 5, and maps non-homologous aerodynamic and Monte Carlo boundaries.",
+      "url": "https://doi.org/10.5281/zenodo.25524106",
+      "doi": "https://doi.org/10.5281/zenodo.25524106",
+      "source": "Zenodo (CERN European Organization for Nuclear Research)",
+      "indoor_evidence": [
+        "indoor"
+      ],
+      "screening_status": "Needs human review",
+      "indoor_relevance": "Related indoor application"
+    },
+    {
+      "title": "TriNav-UAV: Benchmarking Task-Dependent Behavior in Aerial Vision-Language Navigation",
+      "date": "2026-12-19",
+      "year": 2026,
+      "keywords": [
+        "UAV navigation",
+        "benchmark dataset",
+        "object semantics",
+        "autonomous drones",
+        "indoor navigation"
+      ],
+      "summary": "Indoor aerial Vision-and-Language Navigation (Aerial VLN) is a fundamental capability for autonomous drones operating in complex 3D environments. It encompasses three distinct tasks: Category ObjectNav (CatON), Instance ObjectNav (InsON), and Route-following VLN (RfVLN). The same object may play different roles across these tasks, leading to different navigation decisions. However, existing benchmarks typically evaluate these tasks independently in different scenes, making it difficult to disentangle the effects of target semantics from those of scene variations on agent actions. To address this limitation, we introduce TriNav-UAV, a unified benchmark connecting the three tasks through paired trajectories. It provides synchronized front-view RGB-D and omnidirectional LiDAR observations with trajectory-aligned object-state associations. By matching scenes and initial poses across tasks, TriNav-UAV isolates how changing object semantics influence agent actions while physical conditions remain fixed. Behavioral evaluations reveal that agents can identify targets under different task requirements, yet struggle to translate target recognition into task-appropriate navigation decisions. To address this gap, we further introduce HOVER, a framework that leverages complementary RGB-D and LiDAR to derive task-conditioned spatial evidence priors that guide navigation policies. Extensive experiments on unseen scenes show that HOVER improves navigation performance across different architectures. The code and dataset will be publicly released.",
+      "url": "https://doi.org/10.48550/arxiv.2612.32189",
+      "doi": "https://doi.org/10.48550/arxiv.2612.32189",
+      "source": "arXiv",
+      "indoor_evidence": [
+        "Indoor",
+        "indoor"
+      ],
+      "screening_status": "Needs human review",
+      "indoor_relevance": "Related indoor application"
+    },
+    {
+      "title": "A Dual-Altitude Drone-Based Sensing Framework for Thermal Hotspot Detection and Characterization in Wildfire Monitoring: A Scaled Proof-of-Concept Study",
+      "date": "2026-11-24",
+      "year": 2026,
+      "keywords": [
+        "wildfire monitoring",
+        "unmanned aerial vehicles",
+        "quadrotor drones",
+        "infrared thermography"
+      ],
+      "summary": "Wildfires pose significant risks to human life, infrastructure, and ecosystems, while wildfire suppression is a dangerous endeavor. Robotic systems, particularly autonomous unmanned aerial vehicles, can provide a means to improve wildfire detection and monitoring, while reducing the need to expose personnel and manned aircraft to hazardous environments. Wildfire response benefits from sensing systems that can rapidly cover an area while acquiring localized thermal information near a detected region. Unmanned aerial vehicles and autonomous drones provide a viable alternative to manned aerial vehicles due to their lower cost and increased capability to navigate the destructive conditions of wildfires and the complex environments in which they occur. This paper presents a scaled indoor proof-of-concept framework on a 27 g micro quadrotor, costing about USD 470 per vehicle, that integrates dual-altitude trajectory planning, time-of-flight (ToF)-based obstacle sensing and avoidance, thermal heatmap construction, and two-drone task coordination. A higher flight level surveys predefined zones, following which a thermal response sends the drone to a lower flight level for a denser set of measurements. In indoor experiments, positional correction cut the mean cross-track deviation of the onboard position estimate from 0.17 m to 0.06 m, and the final positional error from 0.55 m to 0.04 m, at the cost of 41% more flight time. In mapping flights with heat sources 4-9 °C above ambient temperature, mapped hotspot centroids lay 0.06-0.27 m from source outlines reconstructed from images, where the 55° × 35° thermal sensor array mapped sources more completely than the 110° × 75° arrays. Obstacle avoidance completed its intended functional sequences in three tested configurations, each over five runs, and missed-zone reallocation in a scripted-fault trial. The indoor proof-of-concept experiments with the mild heat sources demonstrated the execution of the tested sensing and coordination sequences, but do not establish calibrated hotspot-boundary accuracy, detection probability, or performance in an active wildfire.",
+      "url": "https://doi.org/10.3390/s26237413",
+      "doi": "https://doi.org/10.3390/s26237413",
+      "source": "Sensors",
+      "indoor_evidence": [
+        "indoor",
+        "indoor",
+        "indoor"
+      ],
+      "screening_status": "Needs human review",
+      "indoor_relevance": "Related indoor application"
+    },
+    {
+      "title": "Coordinated Swarm System of Nano-Drones for Three-Dimensional Indoor Mapping of Carbon Dioxide and Thermal Comfort",
+      "date": "2026-11-20",
+      "year": 2026,
+      "keywords": [
+        "nano-drones",
+        "Crazyflie",
+        "indoor air quality",
+        "thermal comfort",
+        "multi-UAV coordination",
+        "flight path",
+        "height variation",
+        "battery management",
+        "fault monitoring",
+        "indoor ventilation",
+        "indoor mapping"
+      ],
+      "summary": "People spend most of their day indoors, where carbon dioxide and thermal conditions vary across a room and with height, while a single fixed sensor measures only one point and cannot capture this variation. Most drone-based studies have focused on locating gas sources rather than mapping indoor air quality. This study presents a coordinated two-drone system for recording indoor CO2 and Thom’s Discomfort Index along predefined flight trajectories at two heights. Two Crazyflie 2.1+ nano-drones, each fitted with an SCD41 carbon dioxide sensor and a Flow Deck v2 for positioning without GPS, are controlled by a single program that assigns each drone a path based on its battery level and monitors both drones for faults during flight; if one drone fails, the other completes its route. The outdoor co-location test showed a mean CO2 difference of −6.65 ppm between the two sensors. The two-drone system completed the predefined sensing routes in approximately 4 min 20 s, whereas a single-drone trial ended after 6 min 30 s due to battery depletion without completing the planned routes. The drones recorded a CO2 difference of 16.6 ppm between the heights of 0.4 m and 1.0 m. The two heights were flown one after the other, so part of this difference may be due to changes over time. The sensor responds slowly, so the maps show general CO2 trends along the flight paths, not exact locations. The system provides a practical, scalable way to assess indoor air quality and ventilation with spatial detail.",
+      "url": "https://doi.org/10.3390/drones10110870",
+      "doi": "https://doi.org/10.3390/drones10110870",
+      "source": "Drones",
+      "indoor_evidence": [
+        "Indoor",
+        "indoors",
+        "indoor",
+        "indoor",
+        "indoor",
+        "indoor",
+        "indoor",
+        "indoor"
       ],
       "screening_status": "Needs human review",
       "indoor_relevance": "Related indoor application"

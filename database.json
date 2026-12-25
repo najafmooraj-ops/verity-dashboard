@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-24T17:16:02+00:00",
+  "updated_at": "2026-12-25T17:13:58+00:00",
   "screening_criteria": {
     "aircraft_required": "UAV, UAS, unmanned aerial vehicle/system, drone, or aerial robot",
     "indoor_required": "Indoor, warehouse, factory, enclosed facility, racking, or indoor navigation evidence",
@@ -3138,6 +3138,29 @@
         "indoor",
         "indoor",
         "indoor",
+        "indoor"
+      ],
+      "screening_status": "Needs human review",
+      "indoor_relevance": "Related indoor application"
+    },
+    {
+      "title": "Drones Acting Together to Carry One Load: A Systematic Review of Flight Evidence and Planning Models",
+      "date": "2026-11-24",
+      "year": 2026,
+      "keywords": [
+        "UAV swarms",
+        "load sharing",
+        "flight performance",
+        "energy consumption",
+        "coupling time",
+        "emergency logistics",
+        "planning models"
+      ],
+      "summary": "Many healthcare and relief loads exceed what one delivery drone carries; several drones can carry such a load together. This systematic review asks what such groups have shown in flight and how routing and scheduling models represent them. Following the Preferred Reporting Items for Systematic Reviews and Meta-Analyses (PRISMA) 2020 statement and a registered protocol (osf.io/bnhf3), Scopus, Web of Science and IEEE Xplore were searched on 7 October 2026. Eligible were experiments with two or more unmanned aircraft moving one load, simulations of their failure or energy, and planning models assigning several drones to one load. Evidence was graded and synthesized without meta-analysis. In total, 292 reports (244 systems) were included. In 192 flights with a separate payload (159 systems), the median load was 0.35 kg (95% interval 0.30–0.45), 2 systems carried 10 kg or more, and 17% were flown outdoors; 8 systems showed robustness outdoors and none deployment. Speed with the load was stated in 19%, energy in 5% and coupling time in 1% of these flights. None of the eight planning models takes its group parameters from flight evidence or models member failure. Findings on failure, coupling time and the planning models rest on fewer than ten systems each; the small, mostly indoor flights do not show delivery-scale performance. A minimum reporting set and a research agenda are proposed.",
+      "url": "https://doi.org/10.3390/electronics15235491",
+      "doi": "https://doi.org/10.3390/electronics15235491",
+      "source": "Electronics",
+      "indoor_evidence": [
         "indoor"
       ],
       "screening_status": "Needs human review",

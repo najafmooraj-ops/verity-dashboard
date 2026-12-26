@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-25T17:13:58+00:00",
+  "updated_at": "2026-12-26T16:23:16+00:00",
   "screening_criteria": {
     "aircraft_required": "UAV, UAS, unmanned aerial vehicle/system, drone, or aerial robot",
     "indoor_required": "Indoor, warehouse, factory, enclosed facility, racking, or indoor navigation evidence",
@@ -3160,6 +3160,34 @@
       "url": "https://doi.org/10.3390/electronics15235491",
       "doi": "https://doi.org/10.3390/electronics15235491",
       "source": "Electronics",
+      "indoor_evidence": [
+        "indoor"
+      ],
+      "screening_status": "Needs human review",
+      "indoor_relevance": "Related indoor application"
+    },
+    {
+      "title": "Development of a LoRa-Based UAV Surveillance System: Implementation of U-BBU and U-SRU for Real-Time Monitoring on a Ground Station Dashboard",
+      "date": "2026-12-09",
+      "year": 2026,
+      "keywords": [
+        "UAV surveillance",
+        "LoRa",
+        "telemetry transmitter",
+        "telemetry receivers",
+        "airspace safety",
+        "point-to-point communication",
+        "packet delivery ratio",
+        "hyaluronidase",
+        "non-line-of-sight propagation",
+        "ESP32 microcontroller",
+        "real-time monitoring",
+        "packet delay"
+      ],
+      "summary": "The increasing civilian use of Unmanned Aerial Vehicles (UAVs) raises new challenges for airspace safety and management, particularly in areas related to flight operations. Unmonitored and unidentified UAVs may compromise flight safety, especially near airports, approach corridors, and other sensitive airspace. This study develops a LoRa-based UAV Surveillance System using a Broadcast Telemetry Simulator approach, implemented through two main units: the Broadcast Beacon Unit (U-BBU) as a telemetry transmitter and the Surveillance Receiver Unit (U-SRU) as a receiver and data processor integrated with a ground station dashboard. The system employs an ESP32-based embedded architecture with point-to-point (P2P) LoRa communication and a compact 28-byte telemetry payload covering identity, position, altitude, heading, speed, status, sequence number, and CRC. A research and development (R&D) approach was used, comprising hardware design, LoRa module and power-supply integration, data acquisition and logging implementation, and five stages of communication performance testing: indoor functional testing, end-to-end integration testing, Line-of-Sight (LOS) field testing (50-2,000 m), Non-Line-of-Sight (NLOS) urban testing (100-1,200 m), and antenna-height testing, evaluated through RSSI, SNR, Packet Delivery Ratio (PDR), and latency across Spreading Factors SF7, SF9, and SF12. Testing of 11,350 telemetry packets showed an aggregate PDR of 98.81%, with a mean valid-CRC rate of 99.68%. Under LOS conditions, PDR remained above 96% up to 2,000 m for all SF configurations, whereas under urban NLOS conditions PDR declined significantly beyond 800 m for SF9 (down to 92% at 1,200 m) while remaining above 96.67% for SF12 due to its superior receiver sensitivity (-137 dBm). Latency was dominated by SF-dependent airtime, ranging from 74 ms (SF7) to 1,654 ms (SF12). The ground station dashboard reliably displayed and logged data in real time during a sustained 1,000-packet test. This research produces a functional broadcast-telemetry surveillance prototype and a valid, measurable LoRa communication performance dataset, providing a foundation for more advanced UAV surveillance systems",
+      "url": "https://doi.org/10.46491/135gm658",
+      "doi": "https://doi.org/10.46491/135gm658",
+      "source": "Proceeding of International Conference of Advance Transportation, Engineering, and Applied Social Science",
       "indoor_evidence": [
         "indoor"
       ],

@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-29T17:59:11+00:00",
+  "updated_at": "2026-12-30T22:08:04+00:00",
   "screening_criteria": {
     "aircraft_required": "UAV, UAS, unmanned aerial vehicle/system, drone, or aerial robot",
     "indoor_required": "Indoor, warehouse, factory, enclosed facility, racking, or indoor navigation evidence",
@@ -3209,6 +3209,28 @@
       "summary": "Active scene reconstruction enables robots, including unmanned aerial vehicles (UAVs), to autonomously acquire observations while jointly planning motion and constructing 3D models of unknown environments. However, many existing systems are evaluated with ground-truth poses and depth measurements, whereas practical deployment must cope with odometry drift, sensor noise, and constrained sensing payloads. This paper presents ActMVS++, an online monocular active reconstruction system for UAVs. The system maintains separate navigation and reconstruction pose streams: onboard odometry supports metric flight control and waypoint execution, while reconstruction poses are initialized from two-view geometry and refined against a Gaussian map. A hierarchical planner coordinates global scene traversal and local next-best-view search, while a view factor graph selects covisible references for multi-view stereo depth estimation and incremental map updates. At both tested levels of simulated odometry drift on Replica, ActMVS++ outperforms the three evaluated active reconstruction baselines. AirSim evaluations validate the pose-estimation and planning design under realistic odometry. Real-world UAV experiments further demonstrate the feasibility of the complete online closed-loop system for indoor monocular reconstruction.",
       "url": "https://openalex.org/W7254921916",
       "doi": null,
+      "source": "arXiv",
+      "indoor_evidence": [
+        "indoor"
+      ],
+      "screening_status": "Needs human review",
+      "indoor_relevance": "Related indoor application"
+    },
+    {
+      "title": "ActMVS++: Online Monocular Active Reconstruction with Accurate Pose Estimation and Hierarchical Planning",
+      "date": "2026-12-25",
+      "year": 2026,
+      "keywords": [
+        "unmanned aerial vehicles",
+        "pose estimation",
+        "odometry drift",
+        "hierarchical planning",
+        "Gaussian map",
+        "3D reconstruction"
+      ],
+      "summary": "Active scene reconstruction enables robots, including unmanned aerial vehicles (UAVs), to autonomously acquire observations while jointly planning motion and constructing 3D models of unknown environments. However, many existing systems are evaluated with ground-truth poses and depth measurements, whereas practical deployment must cope with odometry drift, sensor noise, and constrained sensing payloads. This paper presents ActMVS++, an online monocular active reconstruction system for UAVs. The system maintains separate navigation and reconstruction pose streams: onboard odometry supports metric flight control and waypoint execution, while reconstruction poses are initialized from two-view geometry and refined against a Gaussian map. A hierarchical planner coordinates global scene traversal and local next-best-view search, while a view factor graph selects covisible references for multi-view stereo depth estimation and incremental map updates. At both tested levels of simulated odometry drift on Replica, ActMVS++ outperforms the three evaluated active reconstruction baselines. AirSim evaluations validate the pose-estimation and planning design under realistic odometry. Real-world UAV experiments further demonstrate the feasibility of the complete online closed-loop system for indoor monocular reconstruction.",
+      "url": "https://doi.org/10.48550/arxiv.2612.41688",
+      "doi": "https://doi.org/10.48550/arxiv.2612.41688",
       "source": "arXiv",
       "indoor_evidence": [
         "indoor"

@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-31T17:54:01+00:00",
+  "updated_at": "2027-01-01T18:12:20+00:00",
   "screening_criteria": {
     "aircraft_required": "UAV, UAS, unmanned aerial vehicle/system, drone, or aerial robot",
     "indoor_required": "Indoor, warehouse, factory, enclosed facility, racking, or indoor navigation evidence",
@@ -3233,6 +3233,104 @@
       "doi": "https://doi.org/10.48550/arxiv.2612.41688",
       "source": "arXiv",
       "indoor_evidence": [
+        "indoor"
+      ],
+      "screening_status": "Needs human review",
+      "indoor_relevance": "Related indoor application"
+    },
+    {
+      "title": "Explainable Deep Reinforcement Learning for 3D UAV Navigation Using Integrated Gradients and Real-Time Offboard Implementation",
+      "date": "2026-12-31",
+      "year": 2026,
+      "keywords": [
+        "explainable AI",
+        "autonomous UAV navigation",
+        "integrated gradients",
+        "feature attribution",
+        "YOLO",
+        "obstacle detection",
+        "altitude adjustment",
+        "AI transparency"
+      ],
+      "summary": "Autonomous unmanned aerial vehicles (UAVs) are increasingly used for infrastructure inspection, traffic monitoring, and emergency response. However, when a UAV changes its speed, direction, or altitude, it is often difficult to determine which observations influenced the navigation policy. In this work, an explainable deep reinforcement learning framework is presented for three-dimensional UAV navigation using soft actor–critic. Integrated Gradients (IG) identifies the depth image features and UAV state variables contributing to each control command. You Only Look Once (YOLO) object detection associates influential image regions with obstacles. Depth features were examined in 11 selected scenarios with the UAV state held fixed. The analysis was extended to all 31 inputs across 866 qualifying maneuver windows from 12 additional simulation episodes. Compared with input gradients, IG increased the mean deletion score by 27.4% and reduced the mean insertion error by 30.3%. KernelSHAP yielded lower insertion error but required 14.2 times the median offline computation time of IG. Navigation success ranged from 95% to 97% in simulation. A DJI Tello completed all 50 recorded indoor flights without crashes. At a nominal 10 Hz, offboard processing, including explanation generation, averaged 75.6 ms.",
+      "url": "https://doi.org/10.3390/drones0004745322",
+      "doi": "https://doi.org/10.3390/drones0004745322",
+      "source": "Drones",
+      "indoor_evidence": [
+        "indoor"
+      ],
+      "screening_status": "Needs human review",
+      "indoor_relevance": "Related indoor application"
+    },
+    {
+      "title": "Devising a method for automated detection and assessment of temporary obstacles along indoor evacuation routes using video data from a small unmanned aerial vehicle",
+      "date": "2026-12-28",
+      "year": 2026,
+      "keywords": [
+        "obstacle detection",
+        "unmanned aerial vehicles",
+        "monocular video",
+        "homography"
+      ],
+      "summary": "This study investigates the process of detecting and quantifying temporary obstacles on the evacuation path in a room using a monocular video of a small-sized unmanned aerial vehicle. The task addressed relates to the lack of methods that determine the metric reference spot of an object and the residual width of the passage using such video. A method of parallax-consistent restoration of the reference spot has been proposed. The lower contours of the segmentation masks are projected onto the floor plane and accumulated over the flight frames. The points of contact with the floor retain their coordinates, and the projections of the raised points are shifted; therefore, they are filtered out. Scanning the planes by height estimates the height of the object, cuts off flat objects, and restores the far boundary of the spot. The critical passage width has been introduced as the diameter of the largest disk passing through the route and the route overlap index. In the computational experiment on the synthetic room mockup, 120 flights were performed under eight scenarios. The average absolute error of the passage width is 1.4 cm versus 17.1 cm for the frame and projection approach and 24.2 cm for the full mask projection. The overlap fraction error is 0.49%, and the route state is determined correctly in 92.5% of the flights. The result is explained by the fact that the method uses only geometrically correct points on the floor plane. A feature is the transfer of the multi-camera homographic constraint to frames of a single moving camera without depth sensors. The method is suitable for regular inspections of routes with floor markings, provided that the camera is calibrated and obstacles are lower than the flight altitude. With the YOLO11n-seg artificial neural network masks (Ultralytics, USA), the width error is 2.1 cm, without floor markings – up to 6.9 cm. The results were obtained in simulation, so they need to be confirmed in actual flights",
+      "url": "https://doi.org/10.15587/1729-4061.2026.383346",
+      "doi": "https://doi.org/10.15587/1729-4061.2026.383346",
+      "source": "Eastern-European Journal of Enterprise Technologies",
+      "indoor_evidence": [
+        "indoor"
+      ],
+      "screening_status": "Needs human review",
+      "indoor_relevance": "Related indoor application"
+    },
+    {
+      "title": "Unmanned aerial vehicle with photorealistic environment mapping capability using SLAM and 3D Gaussian splatting",
+      "date": "2026-12-24",
+      "year": 2026,
+      "keywords": [
+        "unmanned aerial vehicles",
+        "GNSS-denied navigation",
+        "time-of-flight LiDAR",
+        "SLAM",
+        "3D Gaussian Splatting",
+        "coordinate transformation",
+        "COLMAP",
+        "obstacle avoidance",
+        "web-based 3D rendering",
+        "ROS2"
+      ],
+      "summary": "Unmanned Aerial Vehicles (UAVs) serve critical roles in autonomous surveillance and environmental remote sensing. Global Navigation Satellite Systems (GNSS) introduces vulnerabilities in GNSS-denied or signal-degraded environments, such as urban canyons, dense forests, and indoor structures. This study presents a multi-terrain aerial imaging and reconstruction platform engineered for GNSS-denied navigation and photorealistic 3D mapping. The architecture integrates a single-beam Time-of-Flight (ToF) Light Detection and Ranging (LiDAR) sensor and an Inertial Measurement Unit (IMU) within a Robot Operating System 2 (ROS 2) Simultaneous Localization and Mapping (SLAM) stack to achieve bounded state estimation and autonomous obstacle avoidance. To complement 2D occupancy grid navigation, a photorealistic 3D Gaussian Splatting (3DGS) pipeline is developed. A custom coordinate converter bridges ROS 2 SLAM trajectories with COLMAP camera frames, while a LiDAR-assisted metric scale calibration algorithm eliminates monocular scale ambiguity. Reconstructed models are rendered via a serverless, browser-based WebGL viewer requiring zero client-side installation. Experimental evaluations in Gazebo simulations and physical field scenarios demonstrate robust navigation control, accurate metric scale recovery, and high-fidelity 3D visualization, providing an effective solution for GNSS-independent aerial inspection, disaster response, and agricultural surveying. The coordinate converter algorithm is exact to floating-point precision. A Monte Carlo evaluation of the LiDAR-based scale estimation algorithm yields a mean error of 2.5% or less when travel is 1 m or more at 2 cm range noise. The reconstructed 3D model has a PSNR of 25.32 dB on held-out views with a render frame rate of 102 frames per second (FPS) in a web browser.",
+      "url": "https://doi.org/10.1016/j.rineng.2026.114934",
+      "doi": "https://doi.org/10.1016/j.rineng.2026.114934",
+      "source": "Results in Engineering",
+      "indoor_evidence": [
+        "indoor"
+      ],
+      "screening_status": "Needs human review",
+      "indoor_relevance": "Related indoor application"
+    },
+    {
+      "title": "Improvement of Ultra-Wideband-Based 3D Localization for Indoor Drones Using Anchor Auto Calibration and Positioning Based on Machine Learning",
+      "date": "2025-09-22",
+      "year": 2025,
+      "keywords": [
+        "ultra-wideband",
+        "3D localization",
+        "indoor drones",
+        "positioning",
+        "machine learning",
+        "GPS-denied navigation",
+        "indoor navigation"
+      ],
+      "summary": "3D localization is an important parts of indoor drone navigation systems. 3D localization using ultra-wideband (UWB) can be applied to solve the GPS-denied environment problem. However, UWB has some disadvantages related to measurement accuracy, meas",
+      "url": "https://doi.org/10.14716/ijtech.v16i5.7316",
+      "doi": "https://doi.org/10.14716/ijtech.v16i5.7316",
+      "source": "International Journal of Technology",
+      "indoor_evidence": [
+        "Indoor",
+        "indoor",
+        "GPS-denied",
+        "indoor",
+        "GPS-denied",
         "indoor"
       ],
       "screening_status": "Needs human review",
